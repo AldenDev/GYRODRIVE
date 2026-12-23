@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- steering wheel -->
+    <path android:strokeColor="#FF4D2E" android:strokeWidth="7" android:fillColor="#00000000"
+        android:pathData="M54,54m-26,0a26,26 0,1 1,52 0a26,26 0,1 1,-52 0" />
+    <path android:strokeColor="#8793AA" android:strokeWidth="5" android:strokeLineCap="round"
+        android:pathData="M28,54L80,54M54,54L54,80" />
+    <path android:strokeColor="#00E5FF" android:strokeWidth="6" android:strokeLineCap="round"
+        android:pathData="M54,28L54,36" />
+    <path android:fillColor="#8793AA"
+        android:pathData="M54,54m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+</vector>
